@@ -1,0 +1,37 @@
+# LH Probes — technical reference documents
+
+Public documentation for **LH Probes**, the test-probe brand of Shenzhen Dejiabao Electronics Co., Ltd.
+Everything in this repository is copied from pages already published on our own site, and each file names
+the page it came from. We do not add figures here that our published pages do not already carry.
+
+| File | What it covers | Source page |
+|---|---|---|
+| [part-number-guide.md](part-number-guide.md) | How to read an `LH-031FB-5.7` style part number: family, head and tail codes, overall length, and the positions we confirm at the factory | https://ictprobe.com/news/lh-part-number-explained.html |
+| [pitch-and-shaft-names.md](pitch-and-shaft-names.md) | Why 100 / 75 / 50 mil appear in our inch column, and what each pitch name means when you order | https://ictprobe.com/news/mil-pitch-names.html |
+| [shaft-diameters.md](shaft-diameters.md) | The three shaft diameters used under 1.00 mm centres, and what each one buys you | https://ictprobe.com/news/three-shaft-diameters.html |
+| [ingun-cross-reference.md](ingun-cross-reference.md) | The 17 published INGUN-to-LH pairs, with the pitch, tip and force figures our own tables print | https://ictprobe.com/products/ingun-cross-reference.html |
+
+## Where the numbers come from
+
+Every figure in these documents comes from the Dejiabao 2026 catalogue and our factory parameter sheets.
+They are the manufacturer's own specifications, **not third-party test results**.
+
+Commercial terms are deliberately absent. Prices, delivery dates, sample and freight conditions and
+minimum-order quantities are confirmed in writing per enquiry, so they are not published in this repository.
+Customer names and end-use programmes are never published.
+
+## About INGUN
+
+INGUN is a trademark of its owner. Dejiabao is not a licensee, distributor or agent of INGUN, and nothing
+here claims otherwise or implies endorsement. The cross-reference file lists the pairs our own published
+tables give, so that a fixture already built around another brand's part number can be read against ours.
+
+## Product and site
+
+- Site: https://ictprobe.com
+- Products: https://ictprobe.com/products/
+- Series pages: https://ictprobe.com/products/series/
+
+---
+
+LH Probes · Shenzhen Dejiabao Electronics Co., Ltd. · ictprobe.com · sales@ictprobe.com
