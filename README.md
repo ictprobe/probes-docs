@@ -10,6 +10,10 @@ the page it came from. We do not add figures here that our published pages do no
 | [pitch-and-shaft-names.md](pitch-and-shaft-names.md) | Why 100 / 75 / 50 mil appear in our inch column, and what each pitch name means when you order | https://ictprobe.com/news/mil-pitch-names.html |
 | [shaft-diameters.md](shaft-diameters.md) | The three shaft diameters used under 1.00 mm centres, and what each one buys you | https://ictprobe.com/news/three-shaft-diameters.html |
 | [ingun-cross-reference.md](ingun-cross-reference.md) | The 17 published INGUN-to-LH pairs, with the pitch, tip and force figures our own tables print | https://ictprobe.com/products/ingun-cross-reference.html |
+| [flying-probe-vs-bed-of-nails.md](flying-probe-vs-bed-of-nails.md) | Where the probes sit in a flying-probe rack versus a bed-of-nails fixture, and what differs from the probe's side of the hole | https://ictprobe.com/news/flying-probe-vs-ict.html |
+| [hs-code-for-test-probes.md](hs-code-for-test-probes.md) | The six digits we can state for our own goods, where they stop being useful, and the paragraph to send your broker | https://ictprobe.com/news/hs-code-test-probes.html |
+| [probe-wear-and-drift.md](probe-wear-and-drift.md) | The limits a new part ships against, what is layered, cleaning chosen at the tip, and what to send when a reading drifts | https://ictprobe.com/news/spring-probe-wear-and-maintenance.html |
+| [what-our-catalogue-omits.md](what-our-catalogue-omits.md) | What the catalogue does not print: plating thickness now published, mechanical life still not, drawings, and what a laboratory actually tested | https://ictprobe.com/news/what-our-catalogue-does-not-print.html |
 
 ## Where the numbers come from
 
