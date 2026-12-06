@@ -2,7 +2,7 @@
 
 > INGUN is a trademark of its owner. Dejiabao is not a licensee, distributor or agent of INGUN, and nothing here claims otherwise or implies endorsement.
 
-Type the number marked on your fixture probe — for example **GKS 100 307 150 A3000** — and the converter applies the manufacturer's own published rules to give the LH part. Below the tool are the rules themselves and every confirmed part-number pair, so you can check the answer rather than take it on trust.
+This page is an INGUN probe cross reference. Type the number marked on your fixture probe — for example **GKS 100 307 150 A3000** — and the converter applies the manufacturer's own published rules to give the LH part. Below the tool are the rules themselves and every confirmed part-number pair, so you can see how each alternative part number was reached rather than take it on trust.
 
 ## Converter
 
@@ -10,7 +10,7 @@ Runs entirely in your browser. Nothing is sent anywhere until you email us.
 
 ## Every confirmed part-number pair
 
-These 17 pairs come straight from the manufacturer's cross-reference sheet. Where a row does not follow the rules cleanly, it is marked and explained underneath — we have not quietly deleted the awkward ones.
+These 17 pairs are the INGUN probe replacement list, taken straight from the manufacturer's cross-reference sheet. Where a row does not follow the rules cleanly, it is marked and explained underneath — we have not quietly deleted the awkward ones.
 
 | INGUN | LH equivalent | Pitch | Tip | Note | Ask |
 |---|---|---|---|---|---|
@@ -148,7 +148,7 @@ tip shape 90° three-face cone (triangular)  ·  force code A3000 = 3.0 N  ·
 
 ## The conversion rules
 
-Everything the converter does, it does with these four tables and nothing else. They are published so a competitor can be checked and so you can convert a number we have never seen.
+Each equivalent INGUN spring probe row is built from these rules, and the converter uses these four tables and nothing else. They are published so a competitor can be checked and so you can convert a number we have never seen.
 
 ### 1. Series and pitch
 
@@ -239,7 +239,7 @@ Neither is encoded in either manufacturer's part number. Gold thickness over the
 
 ## Send the number you are holding
 
-Tell us the INGUN part marked on the probe, the pitch of your fixture and what you are testing. We reply with the LH part, what changes, and a price.
+To replace INGUN test probe quantities, tell us the INGUN part marked on the probe, the pitch of your fixture and what you are testing. We reply with the LH part, what changes, and a price.
 
 ### By email
 
