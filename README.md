@@ -14,6 +14,7 @@ the page it came from. We do not add figures here that our published pages do no
 | [hs-code-for-test-probes.md](hs-code-for-test-probes.md) | The six digits we can state for our own goods, where they stop being useful, and the paragraph to send your broker | https://ictprobe.com/news/hs-code-test-probes.html |
 | [probe-wear-and-drift.md](probe-wear-and-drift.md) | The limits a new part ships against, what is layered, cleaning chosen at the tip, and what to send when a reading drifts | https://ictprobe.com/news/spring-probe-wear-and-maintenance.html |
 | [what-our-catalogue-omits.md](what-our-catalogue-omits.md) | What the catalogue does not print: plating thickness now published, mechanical life still not, drawings, and what a laboratory actually tested | https://ictprobe.com/news/what-our-catalogue-does-not-print.html |
+| [mixing-probe-series-in-one-plate.md](mixing-probe-series-in-one-plate.md) | Which rows a mixed ICT plate still shares (the contact-resistance limit) and which come in more than one set (current, travel, holder codes), and what our paperwork does not settle | https://ictprobe.com/news/mixing-probe-series-in-one-plate.html |
 
 ## Where the numbers come from
 
