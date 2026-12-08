@@ -15,6 +15,8 @@ the page it came from. We do not add figures here that our published pages do no
 | [probe-wear-and-drift.md](probe-wear-and-drift.md) | The limits a new part ships against, what is layered, cleaning chosen at the tip, and what to send when a reading drifts | https://ictprobe.com/news/spring-probe-wear-and-maintenance.html |
 | [what-our-catalogue-omits.md](what-our-catalogue-omits.md) | What the catalogue does not print: plating thickness now published, mechanical life still not, drawings, and what a laboratory actually tested | https://ictprobe.com/news/what-our-catalogue-does-not-print.html |
 | [mixing-probe-series-in-one-plate.md](mixing-probe-series-in-one-plate.md) | Which rows a mixed ICT plate still shares (the contact-resistance limit) and which come in more than one set (current, travel, holder codes), and what our paperwork does not settle | https://ictprobe.com/news/mixing-probe-series-in-one-plate.html |
+| [deep-fixtures-and-probe-body-length.md](deep-fixtures-and-probe-body-length.md) | Depth and stroke as two different rows, the length ladder we do print, and what no column of ours covers | https://ictprobe.com/news/deep-fixtures-and-probe-body-length.html |
+| [fct-probe-selection-by-measurement.md](fct-probe-selection-by-measurement.md) | Powered or unpowered as the whole difference, where the current row stops being a margin, and what our paperwork does not settle for a functional fixture | https://ictprobe.com/news/fct-probe-selection-by-measurement.html |
 
 ## Where the numbers come from
 
