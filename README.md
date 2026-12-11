@@ -17,6 +17,7 @@ the page it came from. We do not add figures here that our published pages do no
 | [mixing-probe-series-in-one-plate.md](mixing-probe-series-in-one-plate.md) | Which rows a mixed ICT plate still shares (the contact-resistance limit) and which come in more than one set (current, travel, holder codes), and what our paperwork does not settle | https://ictprobe.com/news/mixing-probe-series-in-one-plate.html |
 | [deep-fixtures-and-probe-body-length.md](deep-fixtures-and-probe-body-length.md) | Depth and stroke as two different rows, the length ladder we do print, and what no column of ours covers | https://ictprobe.com/news/deep-fixtures-and-probe-body-length.html |
 | [fct-probe-selection-by-measurement.md](fct-probe-selection-by-measurement.md) | Powered or unpowered as the whole difference, where the current row stops being a margin, and what our paperwork does not settle for a functional fixture | https://ictprobe.com/news/fct-probe-selection-by-measurement.html |
+| [ingun-ks-number-nine-rows.md](ingun-ks-number-nine-rows.md) | Nine rows, six KS numbers, three suffixes, and where the string alone does not pick one part | https://ictprobe.com/news/ingun-ks-number-nine-rows.html |
 
 ## Where the numbers come from
 
